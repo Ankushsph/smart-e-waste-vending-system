@@ -1,0 +1,14 @@
+# Flutter & Dart
+build/
+.dart_tool/
+.flutter-plugins
+.packages
+
+# Website Node/React
+node_modules/
+build/
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
