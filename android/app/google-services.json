@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "717951006156",
+    "firebase_url": "https://binbrain-e49c1-default-rtdb.firebaseio.com",
+    "project_id": "binbrain-e49c1",
+    "storage_bucket": "binbrain-e49c1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717951006156:android:ee28134173eba29b175969",
+        "android_client_info": {
+          "package_name": "com.example.smart_bin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-qkFv32QNfOzqZi7CTNlJXWLilPlrn7A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717951006156:android:4de0d7a9a0f28370175969",
+        "android_client_info": {
+          "package_name": "com.smartbin.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-qkFv32QNfOzqZi7CTNlJXWLilPlrn7A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

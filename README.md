@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart E-waste Vending System
 
 A prize-winning solution for SIH 2025: combining IoT, Hardware, mobile technology, and web platform to revolutionize waste management.
@@ -83,3 +84,21 @@ npm start
 ## 📄 License
 
 This project is open source under the MIT License—see LICENSE for details.
+=======
+# smart_bin
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
+>>>>>>> f7b8924 (Initial commit - Flutter mobile app)
