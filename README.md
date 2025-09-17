@@ -1,6 +1,6 @@
 # Smart E-waste Vending System
 
-A prize-winning solution for SIH 2025: combining IoT, mobile technology, and web platform to revolutionize waste management.
+A prize-winning solution for SIH 2025: combining IoT, Hardware, mobile technology, and web platform to revolutionize waste management.
 
 ---
 
